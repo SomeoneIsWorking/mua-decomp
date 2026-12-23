@@ -1,0 +1,68 @@
+// Structures by the evidence in docs/notes/. Only fields read in the code; sizes are not known.
+
+struct Client;
+Client.IntroStartTime = 0x24;
+Client.Flags = 0x28; // size:0x1
+
+struct Game;
+Game.FrameSeconds = 0x3E8;
+
+struct Command;
+Command.QueueState = 0x870;
+
+// One of four in ProfileInfo, 0x98 apart, starting at +0x8.
+struct Profile;
+Profile.SigninState = 0x0;
+Profile.Name = 0x50;
+
+struct NetPlayManager;
+NetPlayManager.PlayerName = 0x598; // size:0x20
+NetPlayManager.Flags = 0x5E8;
+
+struct igObject;
+igObject.vtable = 0x0;
+igObject.RefCount = 0x4;
+
+struct igMetaObject;
+igMetaObject.Parent = 0x38;
+
+struct igDataList;
+igDataList.Count = 0x8;
+igDataList.Capacity = 0xC;
+igDataList.Data = 0x10;
+
+struct D3DResource;
+D3DResource.Flags = 0x0;
+D3DResource.ReferenceCount = 0x4;
+D3DResource.Parent = 0x18;
+
+struct D3DDevice;
+D3DDevice.DirtyMask = 0x10; // size:0x8
+D3DDevice.DirtyMask2 = 0x18; // size:0x8
+D3DDevice.CommandCursor = 0x30;
+D3DDevice.CommandEnd = 0x34;
+D3DDevice.RegisterShadow = 0x400;
+D3DDevice.VertexShaderConstants = 0x700; // size:0x1000
+D3DDevice.PixelShaderConstants = 0x1700; // size:0x1000
+D3DDevice.OwnerThreadId = 0x2A08;
+D3DDevice.ProgressPointer = 0x2A10;
+D3DDevice.RetirementFence = 0x2A1C;
+D3DDevice.RetirementMask = 0x2A20;
+D3DDevice.WaitFlags = 0x2A3D; // size:0x1
+D3DDevice.RefreshDeadline = 0x2A74;
+D3DDevice.VertexDeclaration = 0x2DA4;
+D3DDevice.StreamSources = 0x3024; // size:0x40
+D3DDevice.StreamStrides = 0x3068; // one byte each, in words
+D3DDevice.Textures = 0x3078;
+D3DDevice.PixelShader = 0x310C;
+D3DDevice.VertexShader = 0x3110;
+D3DDevice.SwapCount = 0x4018;
+D3DDevice.VblankCount = 0x401C;
+
+struct GpuWaitState;
+GpuWaitState.Device = 0x0;
+GpuWaitState.Operation = 0x4;
+GpuWaitState.LastProgress = 0x8;
+GpuWaitState.LastProgressTick = 0xC;
+GpuWaitState.StartTick = 0x10;
+GpuWaitState.StartTimeBase = 0x14;

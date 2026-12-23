@@ -1,0 +1,23 @@
+# The image this decomp covers: default.xex of the Gold Edition disc, title 415607DA, media 5A20A6D4, pinned by SHA-256.
+# Sections are the executable's as the loader maps them, at image base + VirtualAddress (docs/notes/image.md).
+
+[[image]]
+file = "default.xex"
+size = 3981312
+sha256 = "06d1d7811e1668a5c16afef5102ca59b00684dc1ea6184849418f59f022b86b7"
+image_base = 0x82000000
+entry = 0x824806D8
+symbols = "config/symbols/mua.txt"
+layouts = "config/layouts/mua.txt"
+sections = [
+  { name = ".rdata", start = 0x82000400, size = 0xE6170, execute = false },
+  { name = ".pdata", start = 0x820E6600, size = 0x2ECF8, execute = false },
+  { name = ".text", start = 0x82120000, size = 0x75B0C0, execute = true },
+  { name = "PSFD00", start = 0x8287B200, size = 0x5CCC, execute = true },
+  { name = ".data", start = 0x82890000, size = 0x3B5C5C, execute = false },
+  { name = ".XBMOVIE", start = 0x82C45E00, size = 0xC, execute = false },
+  { name = ".XEXID", start = 0x82C46000, size = 0x4, execute = false },
+  { name = ".idata", start = 0x82C50000, size = 0x3AE, execute = false },
+  { name = ".XBLD", start = 0x82C60000, size = 0xC0, execute = false },
+  { name = ".reloc", start = 0x82C60200, size = 0x8C5D4, execute = false },
+]
